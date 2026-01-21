@@ -1,0 +1,36 @@
+2026-01-08 22:55:28 132 mysqld_safe Starting mysqld daemon with databases from /opt/lampp/var/mysql
+2026-01-08 22:55:28 0 [Note] Using unique option prefix 'key_buffer' is error-prone and can break in the future. Please use the full name 'key_buffer_size' instead.
+2026-01-08 22:55:28 0 [Note] /opt/lampp/sbin/mysqld (mysqld 10.4.27-MariaDB) starting as process 290 ...
+2026-01-08 22:55:28 0 [Note] InnoDB: Mutexes and rw_locks use GCC atomic builtins
+2026-01-08 22:55:28 0 [Note] InnoDB: Uses event mutexes
+2026-01-08 22:55:28 0 [Note] InnoDB: Compressed tables use zlib 1.2.11
+2026-01-08 22:55:28 0 [Note] InnoDB: Number of pools: 1
+2026-01-08 22:55:28 0 [Note] InnoDB: Using SSE2 crc32 instructions
+2026-01-08 22:55:28 0 [Note] InnoDB: Initializing buffer pool, total size = 16M, instances = 1, chunk size = 16M
+2026-01-08 22:55:28 0 [Note] InnoDB: Completed initialization of buffer pool
+2026-01-08 22:55:28 0 [Note] InnoDB: If the mysqld execution user is authorized, page cleaner thread priority can be changed. See the man page of setpriority().
+2026-01-08 22:55:28 0 [Note] InnoDB: Upgrading redo log: 2*5242880 bytes; LSN=1762733
+2026-01-08 22:55:28 0 [Note] InnoDB: Starting to delete and rewrite log files.
+2026-01-08 22:55:28 0 [Note] InnoDB: Setting log file /opt/lampp/var/mysql/ib_logfile101 size to 5242880 bytes
+2026-01-08 22:55:28 0 [Note] InnoDB: Setting log file /opt/lampp/var/mysql/ib_logfile1 size to 5242880 bytes
+2026-01-08 22:55:28 0 [Note] InnoDB: Renaming log file /opt/lampp/var/mysql/ib_logfile101 to /opt/lampp/var/mysql/ib_logfile0
+2026-01-08 22:55:28 0 [Note] InnoDB: New log files created, LSN=1762733
+2026-01-08 22:55:28 0 [Note] InnoDB: 128 out of 128 rollback segments are active.
+2026-01-08 22:55:28 0 [Note] InnoDB: Creating sys_virtual system tables.
+2026-01-08 22:55:28 0 [Note] InnoDB: Creating shared tablespace for temporary tables
+2026-01-08 22:55:28 0 [Note] InnoDB: Setting file '/opt/lampp/var/mysql/ibtmp1' size to 12 MB. Physically writing the file full; Please wait ...
+2026-01-08 22:55:28 0 [Note] InnoDB: File '/opt/lampp/var/mysql/ibtmp1' size is now 12 MB.
+2026-01-08 22:55:28 0 [Note] InnoDB: Waiting for purge to start
+2026-01-08 22:55:28 0 [Note] InnoDB: 10.4.27 started; log sequence number 1762733; transaction id 2368
+2026-01-08 22:55:28 0 [Note] InnoDB: Loading buffer pool(s) from /opt/lampp/var/mysql/ib_buffer_pool
+2026-01-08 22:55:28 0 [Note] InnoDB: Cannot open '/opt/lampp/var/mysql/ib_buffer_pool' for reading: No such file or directory
+2026-01-08 22:55:28 0 [Note] Plugin 'FEEDBACK' is disabled.
+2026-01-08 22:55:28 0 [Note] Server socket created on IP: '::'.
+2026-01-08 22:55:28 0 [ERROR] Incorrect definition of table mysql.event: expected column 'sql_mode' at position 14 to have type set('REAL_AS_FLOAT','PIPES_AS_CONCAT','ANSI_QUOTES','IGNORE_SPACE','IGNORE_BAD_TABLE_OPTIONS','ONLY_FULL_GROUP_BY','NO_UNSIGNED_SUBTRACTION','NO_DIR_IN_CREATE','POSTGRESQL','ORACLE','MSSQL','DB2','MAXDB','NO_KEY_OPTIONS','NO_TABLE_OPTIONS','NO_FIELD_OPTIONS','MYSQL323','MYSQL40','ANSI','NO_AUTO_VALUE_ON_ZERO','NO_BACKSLASH_ESCAPES','STRICT_TRANS_TABLES','STRICT_ALL_TABLES','NO_ZERO_IN_DATE','NO_ZERO_DATE','INVALID_DATES','ERROR_FOR_DIVISION_BY_ZERO','TRADITIONAL','NO_AUTO_CREATE_USER','HIGH_NOT_PRECEDENCE','NO_ENGINE_SUBSTITUTION','PAD_CHAR_TO_FULL_LENGTH','EMPTY_STRING_IS_NULL','SIMULTANEOUS_ASSIGNMENT'), found type set('REAL_AS_FLOAT','PIPES_AS_CONCAT','ANSI_QUOTES','IGNORE_SPACE','IGNORE_BAD_TABLE_OPTIONS','ONLY_FULL_GROUP_BY','NO_UNSIGNED_SUBTRACTION','NO_DIR_IN_CREATE','POSTGRESQL','ORACLE','MSSQL','DB2','MAXDB','NO_KEY_OPTIONS','NO_TABLE_OPTIONS','NO_FIELD_OPTIONS','MYSQL323','MYSQL40','ANSI','NO_AUTO_VALU
+2026-01-08 22:55:28 0 [ERROR] mysqld: Event Scheduler: An error occurred when initializing system tables. Disabling the Event Scheduler.
+2026-01-08 22:55:28 6 [Warning] InnoDB: Table mysql/innodb_table_stats has length mismatch in the column name table_name.  Please run mysql_upgrade
+2026-01-08 22:55:28 6 [Warning] InnoDB: Table mysql/innodb_index_stats has length mismatch in the column name table_name.  Please run mysql_upgrade
+2026-01-08 22:55:28 0 [Note] Reading of all Master_info entries succeeded
+2026-01-08 22:55:28 0 [Note] Added new Master_info '' to hash table
+2026-01-08 22:55:28 0 [Note] /opt/lampp/sbin/mysqld: ready for connections.
+Version: '10.4.27-MariaDB'  socket: '/opt/lampp/var/mysql/mysql.sock'  port: 3306  Source distribution
